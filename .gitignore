@@ -1,0 +1,19 @@
+# Local credentials
+*.env
+!*.example.env
+
+# Generated Python files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local OS/editor noise
+.DS_Store
+
+# Generated demo outputs
+cutouts/
+output/
+web_runs/
+feishu_runs/
+fullbody_cutouts/

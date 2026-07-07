@@ -1,0 +1,19 @@
+{
+  "records": [
+    {
+      "record_id": "mock_001",
+      "fields": {
+        "任务名": "look_001",
+        "状态": "待处理",
+        "模板": "基础模板A",
+        "上衣": [{"path": "source_images/dress_shirt.jpg", "name": "dress_shirt.jpg"}],
+        "下装": [{"path": "source_images/jeans.jpg", "name": "jeans.jpg"}],
+        "鞋子": [{"path": "source_images/sneaker.jpg", "name": "sneaker.jpg"}],
+        "包/配饰": [{"path": "source_images/doctor_bag.jpg", "name": "doctor_bag.jpg"}],
+        "帽子": [{"path": "source_images/baseball_cap.jpg", "name": "baseball_cap.jpg"}],
+        "结果图": [],
+        "备注": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "基础模板A",
+  "canvas": {"width": 1400, "height": 1800, "background": "white"},
+  "title": "cleanfit auto collage demo",
+  "subtitle": "Upload slots -> cutout -> white-background outfit result",
+  "slots": {
+    "top": {"x": 215, "y": 195, "w": 350, "h": 505},
+    "bottom": {"x": 215, "y": 735, "w": 350, "h": 870},
+    "shoe": {"x": 790, "y": 1160, "w": 460, "h": 300},
+    "bag": {"x": 790, "y": 585, "w": 460, "h": 380},
+    "cap": {"x": 830, "y": 175, "w": 330, "h": 260},
+    "accessory": {"x": 985, "y": 455, "w": 230, "h": 180}
+  }
+}

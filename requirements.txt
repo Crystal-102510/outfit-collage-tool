@@ -1,0 +1,16 @@
+# Core image pipeline
+Pillow
+numpy
+opencv-python
+
+# Background removal / cutout (U2Net model, downloaded on first run ~176MB)
+rembg[cpu]
+
+# Web workbench
+Flask
+
+# Optional: Alibaba Cloud 服饰分割 SegmentCloth backend
+# alibabacloud_imageseg20191230
+# alibabacloud_tea_openapi
+# alibabacloud_tea_util
+# requests
