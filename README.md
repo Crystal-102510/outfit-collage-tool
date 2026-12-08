@@ -4,6 +4,20 @@
 
 它不是线上网站，不需要买域名，也不需要部署服务器。使用者下载代码后，在自己电脑上运行 `python3 web_app.py`，浏览器打开本地地址即可使用。
 
+![工作台截图：点“使用样例”后自动抠图并生成白底穿搭图](docs/images/workbench-screenshot.png)
+
+**三步跑起来**（已在 Python 3.12 下验证）：
+
+```bash
+git clone https://github.com/Crystal-102510/outfit-collage-tool.git && cd outfit-collage-tool
+python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
+python3 web_app.py   # 打开 http://127.0.0.1:5057 ，点“使用样例”
+```
+
+> 首次生成时会自动下载本地抠图模型（约 1GB），需要等几分钟；之后再用就很快。
+
+生成结果示例：
+
 ![Workbench preview](docs/images/workbench-preview.png)
 
 ## 功能
